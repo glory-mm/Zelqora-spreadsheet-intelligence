@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3-journal
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Django local data
+media/
+backend/media/
+staticfiles/
+backend/staticfiles/
+
+# Node
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Logs and local tooling
+*.log
+.pytest_cache/
+.coverage
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store

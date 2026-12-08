@@ -1,0 +1,15 @@
+asgiref==3.13.0
+Django==5.2.20
+django-cors-headers==4.9.0
+djangorestframework==3.18.3
+et_xmlfile==2.0.0
+networkx==3.7
+numpy==2.5.5
+openpyxl==3.1.5
+pandas==3.1.2
+pillow==13.0.0
+python-dateutil==4.0.0
+python-dotenv==1.2.4
+scipy==1.18.1
+sqlparse==0.6.1
+tzdata==2026.6
